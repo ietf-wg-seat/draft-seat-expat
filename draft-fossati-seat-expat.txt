@@ -5,7 +5,7 @@
 SEAT Working Group                                          M. U. Sardar
 Internet-Draft                                                TU Dresden
 Intended status: Standards Track                              T. Fossati
-Expires: 6 May 2027                                               Linaro
+Expires: 2 July 2027                                              Linaro
                                                                 T. Reddy
                                                                    Nokia
                                                               Y. Sheffer
@@ -14,7 +14,7 @@ Expires: 6 May 2027                                               Linaro
                                                                 UniBw M.
                                                              I. Mihalcea
                                                              Arm Limited
-                                                         2 November 2026
+                                                        29 December 2026
 
 
             Remote Attestation with Exported Authenticators
@@ -65,7 +65,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 6 May 2027.
+   This Internet-Draft will expire on 2 July 2027.
 
 Copyright Notice
 
@@ -917,11 +917,11 @@ Table of Contents
 
    [I-D.ietf-lamps-csr-attestation]
               Ounsworth, M., Tschofenig, H., Birkholz, H., Wiseman, M.,
-              and N. Smith, "Use of Remote Attestation with
-              Certification Signing Requests", Work in Progress,
-              Internet-Draft, draft-ietf-lamps-csr-attestation-33, 2
-              November 2026, <https://datatracker.ietf.org/doc/html/
-              draft-ietf-lamps-csr-attestation-33>.
+              and N. Smith, "Use of Remote Attestation with Certificate
+              Signing Requests", Work in Progress, Internet-Draft,
+              draft-ietf-lamps-csr-attestation-35, 7 December 2026,
+              <https://datatracker.ietf.org/doc/html/draft-ietf-lamps-
+              csr-attestation-35>.
 
    [I-D.ietf-oauth-selective-disclosure-jwt]
               Fett, D., Yasuda, K., and B. Campbell, "Selective
